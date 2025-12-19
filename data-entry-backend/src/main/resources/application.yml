@@ -1,1 +1,18 @@
-spring.application.name=data-entry-backend
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/data_entry_db
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  application:
+    name: data-entry-backend
+
+server:
+  port: 8080

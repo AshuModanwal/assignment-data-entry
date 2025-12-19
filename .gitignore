@@ -1,0 +1,27 @@
+# Node / frontend
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+dist/
+*.log
+
+# Vite / local env
+.env*
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# macOS / Linux / misc
+.DS_Store
+Thumbs.db
+
+# Java / Maven backend
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+
